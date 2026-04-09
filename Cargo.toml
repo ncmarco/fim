@@ -1,0 +1,20 @@
+[package]
+name = "fim"
+version = "0.1.0"
+edition = "2021"
+authors = ["Antigravity"]
+description = "File Integrity Monitor"
+
+[dependencies]
+clap = { version = "4.4", features = ["derive"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+walkdir = "2.4"
+sha2 = "0.10"
+rayon = "1.8"
+thiserror = "1.0"
+anyhow = "1.0"
+log = "0.4"
+env_logger = "0.11"
+chrono = { version = "0.4", features = ["serde"] }
+globset = "0.4"
